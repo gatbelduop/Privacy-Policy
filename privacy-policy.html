@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Privacy Policy — Nuer SDA Hymnal (SDA Bok Din Thok Nath)</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Nuer SDA Hymnal (SDA Bok Din Thok Nath), including local storage, JSON backups, audio playback, and Google AdMob disclosures."
+    />
+    <meta name="theme-color" content="#2563eb" />
+    <style>
+      :root {
+        --bg-body: #f8fafc;
+        --bg-card: #ffffff;
+        --bg-subtle: #f1f5f9;
+        --border-card: rgba(15, 23, 42, 0.1);
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --accent: #2563eb;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg-body: #020617;
+          --bg-card: #0f172a;
+          --bg-subtle: #1e293b;
+          --border-card: rgba(148, 163, 184, 0.18);
+          --text-main: #f1f5f9;
+          --text-muted: #94a3b8;
+          --accent: #60a5fa;
+        }
+      }
+
+      body.dark-mode {
+        --bg-body: #020617;
+        --bg-card: #0f172a;
+        --bg-subtle: #1e293b;
+        --border-card: rgba(148, 163, 184, 0.18);
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --accent: #60a5fa;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, sans-serif;
+        background: var(--bg-body);
+        color: var(--text-main);
+        line-height: 1.65;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        padding: 24px 14px 32px;
+      }
+
+      .policy-shell {
+        max-width: 820px;
+        width: 100%;
+        margin: 0 auto;
+        flex: 1;
+      }
+
+      .policy-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-card);
+        border-radius: 20px;
+        padding: 1.75rem 1.5rem;
+        box-shadow:
+          0 1px 3px rgba(15, 23, 42, 0.05),
+          0 8px 24px rgba(15, 23, 42, 0.04);
+        display: flex;
+        flex-direction: column;
+        gap: 1.15rem;
+      }
+
+      @media (min-width: 640px) {
+        .policy-card {
+          padding: 2.25rem 2.25rem;
+        }
+      }
+
+      .policy-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        border-bottom: 1px solid var(--border-card);
+        padding-bottom: 16px;
+      }
+
+      .policy-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .policy-emblem {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-card);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        color: var(--accent);
+      }
+
+      .policy-card h1 {
+        font-size: 1.4rem;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+
+      .policy-meta {
+        font-size: 13px;
+        color: var(--text-muted);
+      }
+
+      .policy-card h2 {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--accent);
+        margin-top: 6px;
+      }
+
+      .policy-card p,
+      .policy-card li {
+        font-size: 14.5px;
+        color: var(--text-main);
+      }
+
+      .policy-card ul {
+        padding-left: 1.3rem;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .callout {
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-card);
+        border-radius: 14px;
+        padding: 12px 14px;
+        font-size: 13.5px;
+      }
+
+      .policy-back {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 8px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border-card);
+        background: var(--bg-subtle);
+        color: var(--text-main);
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      footer.policy-footer {
+        max-width: 820px;
+        width: 100%;
+        margin: 18px auto 0;
+        text-align: center;
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="policy-shell">
+      <article class="policy-card">
+        <div class="policy-header">
+          <div class="policy-brand">
+            <div class="policy-emblem" aria-hidden="true">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <div>
+              <h1>Privacy Policy</h1>
+              <p class="policy-meta">
+                Nuer SDA Hymnal (SDA Bok Din Thok Nath) &bull; Last Updated:
+                December 16, 2026
+              </p>
+            </div>
+          </div>
+          <a href="./index.html" class="policy-back">&larr; Back to Hymnal</a>
+        </div>
+
+        <p>
+          <strong>Nuer SDA Hymnal</strong> (&ldquo;the App&rdquo;), developed
+          and maintained by <strong>Gatbel Duop Chol</strong>, is a digital
+          Seventh-day Adventist hymnal and choir companion featuring both the
+          <em>Nuer SDA Hymnal</em> and <em>Choir&apos;s Collections</em> in Thok
+          Nath (Nuer). This Privacy Policy explains honestly what data is stored
+          on your device, what data may be processed by third-party advertising
+          on Android, and how you stay in control.
+        </p>
+
+        <h2>1. No Account Required &amp; No Developer Servers</h2>
+        <p>
+          The App does <strong>not</strong> require you to create an account,
+          sign in, or provide your name, email address, or phone number. The
+          developer does not operate a remote server that collects, reads,
+          sells, or stores your personal study notes, favorite hymns, or
+          worship history.
+        </p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          All personal worship records and app preferences you create stay
+          stored strictly on your own device (via browser or Android WebView
+          local storage):
+        </p>
+        <ul>
+          <li>
+            <strong>Worship Lists &amp; History:</strong> Favorite hymns,
+            recently viewed songs, Sabbath Service Setlist queues, and your
+            church worship mode selection.
+          </li>
+          <li>
+            <strong>Notes &amp; Choir Tools:</strong> Personal study notes,
+            choir cues, and saved starting pitch keys per hymn.
+          </li>
+          <li>
+            <strong>Appearance &amp; Reading Preferences:</strong> Theme mode
+            (Auto, Light, Dark), accent color palette, interface language
+            (English or Thok Nath), app font scale, lyric font size, typeface,
+            and selected collection.
+          </li>
+          <li>
+            <strong>Optional Local Song Edits &amp; Edit Lock:</strong> Any
+            hymn text or category edits you make are stored locally on your
+            device. If you set a local admin or editor passphrase, it is stored
+            only on your device as a salted PBKDF2 hash.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Important Notice About the Local Edit Lock:</strong> The
+          editor passphrase feature is a <em>device-local convenience lock</em>
+          to help prevent accidental edits to hymn lyrics or categories. It is
+          <strong>not</strong> secure server-side authentication and can be
+          cleared by resetting app or browser storage.
+        </div>
+
+        <h2>3. Local Audio Files &amp; Device Permissions</h2>
+        <ul>
+          <li>
+            <strong>Audio Playback (Load Audio):</strong> When you choose a
+            choir or practice audio file from your device, it plays directly on
+            your device and is never uploaded to the developer or any third
+            party.
+          </li>
+          <li>
+            <strong>Minimal Permissions:</strong> The App does not request
+            access to your camera, microphone, contacts, SMS, call logs, or
+            precise GPS location. Network access is used only to load optional
+            external links you tap or to display banner ads in Android releases.
+          </li>
+        </ul>
+
+        <h2>4. Backup Export &amp; Import (JSON)</h2>
+        <ul>
+          <li>
+            <strong>Export Backup:</strong> Saves a plain-text JSON file to a
+            folder you select on your device containing your favorites, recents,
+            setlists, saved pitch keys, study notes, local song edits, category
+            overrides, and appearance settings. Local editor lock passphrases
+            are <strong>never</strong> included in exported backup files.
+          </li>
+          <li>
+            <strong>Restore Backup:</strong> Reads only the backup file you
+            explicitly choose, validates the JSON structure, file size, and
+            allowed setting types, and asks for your confirmation before
+            restoring data. Because exported JSON backup files are unencrypted,
+            please store your backup files safely.
+          </li>
+        </ul>
+
+        <h2>5. Advertising &amp; Google AdMob (Android Version)</h2>
+        <p>
+          In the standalone Web/PWA version, no advertising SDKs or analytics
+          trackers are loaded. In the <strong>Android Google Play</strong>
+          release, the App uses <strong>Google AdMob</strong> (Google Mobile Ads
+          SDK) to support free access to the hymnal:
+        </p>
+        <ul>
+          <li>
+            <strong>Respectful Ad Placement:</strong> Non-intrusive banner
+            advertisements are shown <strong>only</strong> on the Home screen
+            and the Hymn Library browsing screen. Banner ads are
+            <strong>never</strong> shown during Hymn Reading or Choir Projector
+            presentations, and no full-screen interstitial ads interrupt
+            worship.
+          </li>
+          <li>
+            <strong>Data Processed by Google AdMob:</strong> When banner ads are
+            loaded in the Android app, Google Mobile Ads SDK may automatically
+            collect and share certain data with Google and its advertising
+            partners, including your device&apos;s Android Advertising ID
+            (AAID), IP address (used to estimate coarse/approximate location),
+            app interaction events (such as ad views and taps), and crash or
+            diagnostic performance metrics for ad delivery, frequency capping,
+            analytics, and fraud prevention.
+          </li>
+          <li>
+            <strong>Consent &amp; Your Ad Choices:</strong> Where required by
+            law (such as the European Economic Area, the UK, and Switzerland),
+            the app presents a consent prompt allowing you to choose
+            personalized or non-personalized ads or update your consent choice.
+            You may also reset your Advertising ID or opt out of personalized
+            advertising at any time in your Android device&apos;s
+            <em>Settings &rarr; Google &rarr; Ads</em>.
+          </li>
+          <li>
+            <strong>Google&apos;s Privacy Policy:</strong> To learn more about
+            how Google uses data from apps that use Google AdMob, please visit
+            <a
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noopener noreferrer"
+              >How Google uses information from sites or apps that use our
+              services</a
+            >
+            and
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Privacy Policy</a
+            >.
+          </li>
+        </ul>
+
+        <h2>6. External Links &amp; Sharing</h2>
+        <p>
+          The App provides optional buttons to share hymns (such as WhatsApp or
+          Telegram) and links to contact the developer or view developer
+          profiles (Email, Phone, WhatsApp, GitHub, LinkedIn, Facebook, and
+          YouTube). Opening any external link leaves the App and is governed by
+          that third-party service&apos;s own privacy policy.
+        </p>
+
+        <h2>7. How to Delete Your Data</h2>
+        <ul>
+          <li>
+            <strong>In-App Deletion:</strong> Open
+            <strong>Settings &rarr; Clear Personal Data</strong> to immediately
+            and permanently erase all favorites, personal study notes, recents,
+            service setlists, saved pitch keys, local song edits, and local edit
+            lock hashes from your device.
+          </li>
+          <li>
+            <strong>Device Deletion:</strong> Uninstalling the Android app or
+            clearing your browser/site storage also removes all locally stored
+            app data. Any JSON backup files you manually exported remain on your
+            device until you delete them.
+          </li>
+        </ul>
+
+        <h2>8. Children&apos;s Privacy</h2>
+        <p>
+          Nuer SDA Hymnal contains sacred worship content suitable for
+          worshippers of all ages. The developer does not knowingly collect
+          personally identifiable information from children under 13 (or the
+          applicable age of digital consent in your jurisdiction). If you
+          believe a child has provided personal information through external
+          contact channels, please contact the developer so it can be deleted.
+        </p>
+
+        <h2>9. Changes to This Privacy Policy &amp; Contact</h2>
+        <p>
+          If this Privacy Policy changes—for example, if new features or
+          services are introduced—the updated version will be published here with
+          a revised &ldquo;Last Updated&rdquo; date. For any privacy questions,
+          data requests, or hymn corrections, please contact:
+        </p>
+        <p>
+          <strong>Developer:</strong> Gatbel Duop Chol<br />
+          <strong>Email:</strong>
+          <a href="mailto:gatbelduopchol@gmail.com">gatbelduopchol@gmail.com</a
+          ><br />
+          <strong>Phone / WhatsApp:</strong> +251 960446607<br />
+          <strong>Website:</strong>
+          <a
+            href="https://gatbelduop.github.io/Info/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >https://gatbelduop.github.io/Info/</a
+          >
+        </p>
+      </article>
+    </main>
+
+    <footer class="policy-footer">
+      <p>
+        &copy; 2026 Nuer SDA Hymnal. All rights reserved. &middot; Developed by
+        Gatbel Duop Chol
+      </p>
+    </footer>
+    <script>
+      (function () {
+        try {
+          var mode = localStorage.getItem("nuer_sda_theme") || "auto";
+          var dark =
+            mode === "dark" ||
+            (mode === "auto" &&
+              window.matchMedia &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.body.classList.add("dark-mode");
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>
