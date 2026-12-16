@@ -225,6 +225,12 @@
           on your device, what data may be processed by third-party advertising
           on Android, and how you stay in control.
         </p>
+        <p>
+          The developer has permission from the relevant church members to
+          include the hymns and choir materials in the App. This permission
+          does not transfer ownership of any third-party copyrights; those
+          remain with their respective rights holders.
+        </p>
 
         <h2>1. No Account Required &amp; No Developer Servers</h2>
         <p>
@@ -237,9 +243,14 @@
 
         <h2>2. Data Stored Locally on Your Device</h2>
         <p>
-          All personal worship records and app preferences you create stay
-          stored strictly on your own device (via browser or Android WebView
-          local storage):
+          Personal worship records and app preferences are stored locally by
+          the App. In the Android version, Android Auto Backup is enabled, so
+          eligible app-private files and preferences may be backed up to your
+          Google account according to your device backup settings and restored
+          when you set up the App on a device. This system backup is provided
+          by Android and Google, not by servers operated by the developer. In
+          the Web/PWA version, data remains in that browser's local storage
+          unless you export a backup:
         </p>
         <ul>
           <li>
@@ -283,8 +294,9 @@
           <li>
             <strong>Minimal Permissions:</strong> The App does not request
             access to your camera, microphone, contacts, SMS, call logs, or
-            precise GPS location. Network access is used only to load optional
-            external links you tap or to display banner ads in Android releases.
+            precise GPS location. Network access is used for Google AdMob
+            banner ads and consent messages in Android releases, and to open
+            optional external links you tap.
           </li>
         </ul>
 
@@ -333,12 +345,15 @@
             analytics, and fraud prevention.
           </li>
           <li>
-            <strong>Consent &amp; Your Ad Choices:</strong> Where required by
-            law (such as the European Economic Area, the UK, and Switzerland),
-            the app presents a consent prompt allowing you to choose
-            personalized or non-personalized ads or update your consent choice.
-            You may also reset your Advertising ID or opt out of personalized
-            advertising at any time in your Android device&apos;s
+            <strong>Consent &amp; Your Ad Choices:</strong> The Android app
+            uses Google&apos;s User Messaging Platform (UMP) SDK to request
+            consent information and show configured privacy messages when
+            required. Ads are requested only when the UMP SDK reports that
+            requests are permitted. When a privacy-options entry point is
+            required, you can reopen the choices from
+            <strong>Settings &rarr; Legal &amp; Privacy &rarr; Manage Ad
+            Privacy Choices</strong>. You can also reset your Advertising ID
+            or change ad personalization in your Android device&apos;s
             <em>Settings &rarr; Google &rarr; Ads</em>.
           </li>
           <li>
@@ -374,10 +389,13 @@
         <ul>
           <li>
             <strong>In-App Deletion:</strong> Open
-            <strong>Settings &rarr; Clear Personal Data</strong> to immediately
-            and permanently erase all favorites, personal study notes, recents,
-            service setlists, saved pitch keys, local song edits, and local edit
-            lock hashes from your device.
+            <strong>Settings &rarr; Clear Personal Data</strong> to erase
+            favorites, personal study notes, recents, service setlists, saved
+            pitch keys, local song edits, and local edit lock hashes from the
+            App&apos;s local storage. Android backup copies are managed
+            separately and may remain until Android refreshes or removes the
+            backup, or you delete it through your device or Google account
+            backup settings.
           </li>
           <li>
             <strong>Device Deletion:</strong> Uninstalling the Android app or
